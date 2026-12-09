@@ -3,6 +3,11 @@
 Personal LaTeX macros shared across papers, reports, and presentations.
 The initial definitions come from the M2 internship report.
 
+## Project-specific files
+
+`geogossip.tex` contains the notation and placeholders specific to the geogossip
+paper. Load it after `macros/macros.tex`.
+
 ## Usage
 
 Add this repository as a submodule in a LaTeX project:
