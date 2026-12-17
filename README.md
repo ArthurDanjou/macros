@@ -6,7 +6,9 @@ The initial definitions come from the M2 internship report.
 ## Project-specific files
 
 `geogossip.tex` contains the notation and placeholders specific to the geogossip
-paper. Load it after `macros/macros.tex`.
+paper. `signsgd-kappa-star.tex` contains the binary robustness, tie-variant and
+majority-vote notation specific to the SignSGD Kappa Star paper. Load either
+file after `macros/macros.tex`.
 
 ## Usage
 
