@@ -6,7 +6,9 @@ The initial definitions come from the M2 internship report.
 ## Project-specific files
 
 `geogossip.tex` contains the notation and placeholders specific to the geogossip
-paper. Load it after `macros/macros.tex`.
+paper. `icml2027.tex` contains the binary robustness, tie-variant and
+majority-vote notation specific to the ICML 2027 SignSGD paper. Load either
+file after `macros/macros.tex`.
 
 ## Usage
 
